@@ -196,7 +196,7 @@ Servo mootor - seda kontrollitakse Arduinost elektriimpulsside saatmine.
 ##  Project 11 - Crystal Ball
 
 ![image](https://github.com/user-attachments/assets/5bc6f2b9-67c6-489d-bb77-bc7025cacdda)
-![image](https://github.com/user-attachments/assets/254f4fd2-3086-41cc-8072-40dd316d4982)
+![image](https://github.com/user-attachments/assets/bd396a9d-906f-4f52-8c92-b17cc96388de)
 
 
 ***
