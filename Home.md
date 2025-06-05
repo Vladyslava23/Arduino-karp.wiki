@@ -31,46 +31,44 @@ Jumper wires – kasutage neid komponentide ühendamiseks üksteisega leivaplaad
 ***
 
 ### Mikrokontrollerid
-Mikrokontroller on kivi/kiip, mille sees on pisike arvuti (Computer on a Chip).
-See koosneb reeglina protsessorist, mälust, sisendidest ja väljunditest ning kõik ühe kivi sees.
+
+Mikrokontroller on mikroskeem, mis on mõeldud elektroonikaseadmete juhtimiseks.
 
 ![image](https://github.com/user-attachments/assets/cb0b04d9-de58-4e78-993a-8e57f72778e8)
 
 ***
 ### Batery Snap
 
-Batery Snap – kasutatakse 9V aku ühendamiseks
-toitejuhtmed, mida saab hõlpsasti ühendada a
-leivalaud või teie Arduino. Need magnetväljad tõmbavad magneteid ligi ja tõrjuvad neid, pannes võlli pöörlema.
+Battery snap on patarei ühendamiseks mõeldud pistik.
 
 ![image](https://github.com/user-attachments/assets/7b0e5d55-e48f-4877-9edf-636e231e7434)
 
 ***
 ### Diood
 
-Diood – tagab elektrivoolu ainult ühes dioodis rektsioon. Anood pool ühendub üldiselt kõrgema punktiga energiat teie vooluringis. Katood tavaliselt ühendub madalama energia punktiga või maapinnale. Katoodile on tavaliselt märgitud riba komponendi korpuse ühel küljel.
+Diood on elektroonikakomponent, mis juhib voolu ainult ühes suunas.
 
 ![image](https://github.com/user-attachments/assets/b58d567e-53c9-405a-bb53-fa7470c5f3d7)
 ***
 ### DC motor
 
-DC motor – muudab elektrienergia mehaaniliseks energiaks, kui sellele rakendatakse elektrit
-selle juhtmed. Mootori sees olevad traadirullid muutuvad
-magnetiseeritakse, kui vool läbib neid.
+DC motor on mootor, mis töötab alalisvooluga ja muudab elektrienergia mehaaniliseks pöörlemiseks.
+
 
 ![image](https://github.com/user-attachments/assets/2c018898-3508-4c5f-949b-5998f4f849bb)
 
 ***
 ### Resistors
 
-Resistors – takistavad elektrienergia voolu ahelas, muutes pinget ja voolu selle tulemusena. Värvilised triibud külgedel takistid näitavad nende väärtust (vt takisti värvi kooditabel).
+Takistid on elektroonikakomponendid, mis piiravad või reguleerivad elektrivoolu ahelas.
 
 ![image](https://github.com/user-attachments/assets/3cfac0ca-6a7f-48ff-a175-ddfa5d300a8b)
 
 ***
 ### Photoresistor
 
-Fotoresistor – (nimetatakse ka fotoelemendiks, valgusest sõltuva takisti jaoks). Muutuva takisti, mis muudab oma takistust selle pinnale langeva valguse hulga alusel.
+Fotoresistor on takisti, mille takistus muutub vastavalt valguse hulgale: mida rohkem valgust, seda väiksem takistus.
+
 
 ![image](https://github.com/user-attachments/assets/8d6a7df6-ad78-4419-b1c1-d7c6e4aa85dd)
 ![image](https://github.com/user-attachments/assets/20b25800-8754-4ec1-aaba-ff7cad3863b7)
