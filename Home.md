@@ -1,6 +1,6 @@
 # ARDUINO
 
-## _Autorid: Vladyslava, Yuna
+## _Autorid: Vladyslava, Yuna_
 
 
 
@@ -12,7 +12,7 @@
 Arduino on platvorm elektrooniliste projektide loomiseks mikrokontrolleri ja lihtsa programmeerimise abil.
 
 
-![image](https://github.com/user-attachments/assets/d1019943-19b6-43b1-b95a-5eb4c0eff5cd)
+![image](https://github.com/user-attachments/assets/2c40953a-fdaf-4927-a587-6f1104af841c)
 
 ***
 ### Breadboard
@@ -20,22 +20,21 @@ Arduino on platvorm elektrooniliste projektide loomiseks mikrokontrolleri ja lih
 Breadboard on spetsiaalne plaat elektrooniliste vooluringide kokkupanekuks ilma jootmiseta, mis võimaldab teil komponente kiiresti ühendada ja vooluringi toimimist testida.
 
 
-![image](https://github.com/user-attachments/assets/4b3e77e9-6866-4641-8705-5f5cb008e8d9)
+![image](https://github.com/user-attachments/assets/da5b414a-2029-4848-baa1-7c1c85e37fce)
 
 ***
 ### Jumper wires
 
 Jumper wires – kasutage neid komponentide ühendamiseks üksteisega leivaplaadil ja Arduinoga.
 
-![image](https://github.com/user-attachments/assets/7d94d243-7211-40d7-b325-1c8b5c9db4fd)
-
+![image](https://github.com/user-attachments/assets/0401cb99-ccb0-4e22-8748-658d7183dbd7)
 ***
 
 ### Mikrokontrollerid
 Mikrokontroller on kivi/kiip, mille sees on pisike arvuti (Computer on a Chip).
 See koosneb reeglina protsessorist, mälust, sisendidest ja väljunditest ning kõik ühe kivi sees.
 
-![image](https://github.com/user-attachments/assets/1a005afa-1249-495c-b9d1-b0568fad6f97)
+![image](https://github.com/user-attachments/assets/cb0b04d9-de58-4e78-993a-8e57f72778e8)
 
 ***
 ### Batery Snap
@@ -44,15 +43,14 @@ Batery Snap – kasutatakse 9V aku ühendamiseks
 toitejuhtmed, mida saab hõlpsasti ühendada a
 leivalaud või teie Arduino. Need magnetväljad tõmbavad magneteid ligi ja tõrjuvad neid, pannes võlli pöörlema.
 
-![image](https://github.com/user-attachments/assets/31b52d18-c847-4d3f-9f09-007abc0cf446)
+![image](https://github.com/user-attachments/assets/7b0e5d55-e48f-4877-9edf-636e231e7434)
 
 ***
 ### Diood
 
 Diood – tagab elektrivoolu ainult ühes dioodis rektsioon. Anood pool ühendub üldiselt kõrgema punktiga energiat teie vooluringis. Katood tavaliselt ühendub madalama energia punktiga või maapinnale. Katoodile on tavaliselt märgitud riba komponendi korpuse ühel küljel.
 
-![image](https://github.com/user-attachments/assets/3466dc77-b73f-4454-af4e-63736beea52c)
-
+![image](https://github.com/user-attachments/assets/b58d567e-53c9-405a-bb53-fa7470c5f3d7)
 ***
 ### DC motor
 
@@ -67,15 +65,15 @@ magnetiseeritakse, kui vool läbib neid.
 
 Resistors – takistavad elektrienergia voolu ahelas, muutes pinget ja voolu selle tulemusena. Värvilised triibud külgedel takistid näitavad nende väärtust (vt takisti värvi kooditabel).
 
-![image](https://github.com/user-attachments/assets/1fe5e906-b60e-4a52-bc72-b24b35bfd4ed)
+![image](https://github.com/user-attachments/assets/3cfac0ca-6a7f-48ff-a175-ddfa5d300a8b)
 
 ***
 ### Photoresistor
 
 Fotoresistor – (nimetatakse ka fotoelemendiks, valgusest sõltuva takisti jaoks). Muutuva takisti, mis muudab oma takistust selle pinnale langeva valguse hulga alusel.
 
-![image](https://github.com/user-attachments/assets/b71dee27-2c19-4197-80b1-610e4f53c0a6) 
-![image](https://github.com/user-attachments/assets/40de544e-b52a-4bb3-982e-c9d74795bf54)
+![image](https://github.com/user-attachments/assets/8d6a7df6-ad78-4419-b1c1-d7c6e4aa85dd)
+![image](https://github.com/user-attachments/assets/20b25800-8754-4ec1-aaba-ff7cad3863b7)
 ***
 ### LED
 
